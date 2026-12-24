@@ -12,15 +12,16 @@
     
 
     <!--############ FAVICON ###################-->
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
 
-    <!--############ HUGEICON ###################-->
-    <link rel="stylesheet" href="https://cdn.hugeicons.com/font/hgi-stroke-rounded.css" />
     <title>Shishir Zaman | Graduate Student, Bishop's University</title>
     <meta name="description" content="Portfolio of Shishir Zaman, Computer Science graduate student at Bishop's University and former Software Engineer at BJIT Limited. Experience, publication, skills and projects.">
 </head>
 
 <body>
+    <!--############ Floating particles ############-->
+    <canvas id="particles" aria-hidden="true"></canvas>
+
     <div class="container">
     <!--################ Header ################-->
         <nav id="header">
@@ -106,6 +107,7 @@
                     <div class="icon scholar"><i class="uil uil-graduation-cap"></i></div>
                     <div class="icon linkedin" onclick="window.open('https://www.linkedin.com/in/shishir-zaman-4b09b5139/')">
                         <i class="uil uil-linkedin-alt"></i></div>
+                    <div class="icon youtube" onclick="window.open('https://www.youtube.com/@NeuralBanglaAcademy')"><i class="uil uil-youtube"></i></div>
                     <div class="icon github" onclick="window.open('https://github.com/Shishirjaman')"><i class="uil uil-github-alt"></i></div>
                     <div class="icon leetcode" onclick="window.open('https://leetcode.com/u/Shishir_Zaman/')">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.851 3L4.63 12a2.06 2.06 0 0 0 0 2.965l5.555 5.421c.84.819 2.2.819 3.038 0L16 17.676"/><path d="m6.332 10.338l3.852-3.76a2.186 2.186 0 0 1 3.038 0l2.777 2.711M11 13h9"/></svg>
@@ -211,6 +213,36 @@
                 </div>
                 <div class="skills-box">
                     <div class="skills-header">
+                        <h3>Machine Learning & Deep Learning</h3>
+                    </div>
+                    <div class="skills-list">
+                        <span>Machine Learning</span>
+                        <span>Deep Learning</span>
+                        <span>Explainable AI (XAI)</span>
+                        <span>Transformers</span>
+                        <span>Vision Transformer (ViT)</span>
+                        <span>Data-efficient Image Transformer (DeiT)</span>
+                        <span>Swin Transformer</span>
+                        <span>Detection Transformer (DETR)</span>
+                        <span>TimeSformer</span>
+                        <span>Segment Anything Model (SAM)</span>
+                    </div>
+                </div>
+                <div class="skills-box">
+                    <div class="skills-header">
+                        <h3>Generative AI & LLMs</h3>
+                    </div>
+                    <div class="skills-list">
+                        <span>Vision Language Model (VLM)</span>
+                        <span>Retrieval-Augmented Generation (RAG)</span>
+                        <span>LLM API Integration</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="skills-box">
+                    <div class="skills-header">
                         <h3>Data Analysis, Processing & Visualization</h3>
                     </div>
                     <div class="skills-list">
@@ -230,10 +262,7 @@
                         <span>PostgreSQL</span>
                         <span>SQlite3</span>
                     </div>
-                </div>   
-            </div>
-
-            <div class="row">
+                </div>
                 <div class="skills-box">
                     <div class="skills-header">
                         <h3>Framework</h3>
@@ -247,6 +276,9 @@
                         <span>React</span>
                     </div>
                 </div>
+            </div>
+
+            <div class="row">
                 <div class="skills-box">
                     <div class="skills-header">
                         <h3>UML Diagram Tools</h3>
@@ -269,8 +301,6 @@
                         <span>CL-450(HED)</span>
                     </div>
                 </div>
-            </div>
-            <div class="row">
                 <div class="skills-box">
                     <div class="skills-header">
                         <h3>Coding Standard</h3>
@@ -398,11 +428,12 @@
                     <div class="contact-info">
                         <h2>Find me <i class="uil uil-location-arrow"></i></h2>
                         <p><i class="uil uil-envelope"></i> Email: 
-                            <a href="mailto:shishirjaman.sj@gmail.com"></a>
-                            shishirjaman.sj@gmail.com</p>
+                            <a href="mailto:shishirjaman.sj@gmail.com">
+                                shishirjaman.sj@gmail.com
+                            </a></p>
                         <p><i class="uil uil-phone"></i> Mobile: 
-                            <a href="tel:+18195705040"></a>
-                            (+1)819-570-5040</p>
+                            <a href="tel:+18195705040">(+1)819-570-5040
+                            </a></p>
                     </div>
             </div>
         </section>
@@ -475,6 +506,7 @@
             <div class="icon scholar"><i class="uil uil-graduation-cap"></i></div>
             <div class="icon linkedin" onclick="window.open('https://www.linkedin.com/in/shishir-zaman-4b09b5139/')">
                 <i class="uil uil-linkedin-alt"></i></div>
+            <div class="icon youtube" onclick="window.open('https://www.youtube.com/@NeuralBanglaAcademy')"><i class="uil uil-youtube"></i></div>
             <div class="icon github" onclick="window.open('https://github.com/Shishirjaman')"><i class="uil uil-github-alt"></i></div>
             <div class="icon leetcode" onclick="window.open('https://leetcode.com/u/Shishir_Zaman/')">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.851 3L4.63 12a2.06 2.06 0 0 0 0 2.965l5.555 5.421c.84.819 2.2.819 3.038 0L16 17.676"/><path d="m6.332 10.338l3.852-3.76a2.186 2.186 0 0 1 3.038 0l2.777 2.711M11 13h9"/></svg>
@@ -489,14 +521,11 @@
 
 
 
-
-    <!-- ############## Typing JS Link ########## -->
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-
     <!-- ############## Scroll Reveal JS Link ##### -->
     <script src="https://unpkg.com/scrollreveal"></script>
 
     <!-- ############# Main JS #################### -->
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/particles.js"></script>
 </body>
 </html>

@@ -1,102 +1,62 @@
-// -------------------- Navigation bar function -----------------
+// --------------- Open / close the menu ---------------
+const navMenu = document.getElementById('myNavMenu')
+
 function myMenuFunction(){
-    var menuBtn = document.getElementById("myNavMenu")
-
-    if(menuBtn.className === "nav-menu"){
-
-        menuBtn.className += " responsive";
-
-    }else{
-        menuBtn.className = "nav-menu";
-    }
+    navMenu.classList.toggle('responsive')
 }
 
-// ------------------- Add Shadow on nagivation bar while scrolling -----------
-window.onscroll = function(){headerShadow()};
+// --------------- Header shadow while scrolling ---------------
+const header = document.getElementById('header')
 
 function headerShadow(){
-    const navHeader = document.getElementById("header");
-
-    if(document.body.scrollTop > 50 || document.documentElement.scrollTop > 50){
-        navHeader.style.boxShadow = "0 1px 6px rgba(0, 0, 0, 0.1)";
-        navHeader.style.height = "70px";
-        navHeader.style.lineHeight = "70px";
-    }else{
-        navHeader.style.boxShadow = "none";
-        navHeader.style.height = "70px";
-        navHeader.style.lineHeight = "70px";
-    }
+    header.style.height = '70px'
+    header.style.lineHeight = '70px'
+    header.style.boxShadow = window.scrollY > 50 ? '0 1px 6px rgba(0, 0, 0, 0.1)' : 'none'
 }
 
-// --------------- Scroll Reveal Animation ----------------
+window.addEventListener('scroll', headerShadow)
+
+// --------------- Scroll animations ---------------
 const sr = ScrollReveal({
-    origin : 'top',
-    distance : '80px',
-    duration : 2000,
-    reset : true
+    origin: 'top',
+    distance: '80px',
+    duration: 2000,
+    reset: true
 })
 
-// ------------- Home -------------------
-sr.reveal('.featured-text-card', {})
-sr.reveal('.featured-name', {delay : 100})
-sr.reveal('.featured-text-info', {delay : 200})
-sr.reveal('.featured-text-btn', {delay : 200})
-sr.reveal('.social-icons', {delay : 200})
-sr.reveal('.featured-image', {delay : 300})
+// Slide in from the top
+sr.reveal('.featured-text-card, .top-header')
+sr.reveal('.featured-name', {delay: 100})
+sr.reveal('.featured-text-info, .featured-text-btn, .social-icons', {delay: 200})
+sr.reveal('.featured-image', {delay: 300})
 
-// ----------- Experice Box ---------------
-sr.reveal('.experience-box', {interval : 200})
+// Slide in one after another
+sr.reveal('.experience-box', {interval: 200})
+sr.reveal('.project-box', {interval: 200})
+sr.reveal('.note-box', {interval: 200})
 
-// ----------- Project Box ----------------
-sr.reveal('.project-box', {interval : 200})
+// Slide in from the left
+sr.reveal('.publication-info, .education-info, .contact-info, .certificate-info', {origin: 'left', delay: 100})
 
-// ----------- Note Box ----------------
-sr.reveal('.note-box', {interval : 200})
+// Slide in from the right
+sr.reveal('.about-info, .skills-box, .award-info', {origin: 'right', delay: 100})
 
-// ----------- Headings ------------------
-sr.reveal('.top-header', {})
-
-// ----------- About info & Contact info ---------------
-const srLeft = ScrollReveal({
-    origin : 'left',
-    distance : '80px',
-    duration : 2000,
-    reset : true
-})
-
-srLeft.reveal('.publication-info', {delay : 100})
-srLeft.reveal('.education-info', {delay : 100})
-srLeft.reveal('.contact-info', {delay : 100})
-srLeft.reveal('.certificate-info', {delay : 100})
-
-// ------------ Skills & Form Box --------------
-const srRight = ScrollReveal({
-    origin : 'right',
-    distance : '80px',
-    duration : 2000,
-    reset : true
-})
-
-srRight.reveal('.about-info', {delay : 100})
-srRight.reveal('.skills-box', {delay : 100})
-srRight.reveal('.award-info', {delay : 100})
-
-// --------------- Change Active Link --------------
+// --------------- Highlight the current menu item ---------------
 const sections = document.querySelectorAll('section[id]')
-const navLinks = document.querySelectorAll('.nav-menu .nav-link')
+const navLinks = document.querySelectorAll('.nav-link')
 
 function scrollActive(){
-    let currentId = 'home';
+    let currentId = 'home'
 
     sections.forEach(section => {
         if(section.getBoundingClientRect().top <= 150){
-            currentId = section.id;
+            currentId = section.id
         }
-    });
+    })
 
     navLinks.forEach(link => {
-        link.classList.toggle('active-link', link.getAttribute('href') === '#' + currentId);
-    });
+        link.classList.toggle('active-link', link.getAttribute('href') === '#' + currentId)
+    })
 }
 
 window.addEventListener('scroll', scrollActive)
