@@ -16,7 +16,8 @@
 
     <!--############ HUGEICON ###################-->
     <link rel="stylesheet" href="https://cdn.hugeicons.com/font/hgi-stroke-rounded.css" />
-    <title>Portfolio</title>
+    <title>Shishir Zaman | Graduate Student, Bishop's University</title>
+    <meta name="description" content="Portfolio of Shishir Zaman, Computer Science graduate student at Bishop's University and former Software Engineer at BJIT Limited. Experience, publication, skills and projects.">
 </head>
 
 <body>
@@ -55,6 +56,11 @@
                         <div class="circle"></div>
                     </li>
                     <li class="nav-list">
+                        <a href="#award" class="nav-link" onclick="myMenuFunction()">
+                        Awards</a>
+                        <div class="circle"></div>
+                    </li>
+                    <li class="nav-list">
                         <a href="#projects" class="nav-link" onclick="myMenuFunction()">Projects</a>
                         <div class="circle"></div>
                     </li>
@@ -64,6 +70,11 @@
                     </li>
                     <li class="nav-list">
                         <a href="#contact" class="nav-link" onclick="myMenuFunction()">Contact</a>
+                        <div class="circle"></div>
+                    </li>
+                    <li class="nav-list">
+                        <a href="#notes" class="nav-link" onclick="myMenuFunction()">Notes
+                        </a>
                         <div class="circle"></div>
                     </li>
                 </ul>
@@ -96,7 +107,9 @@
                     <div class="icon linkedin" onclick="window.open('https://www.linkedin.com/in/shishir-zaman-4b09b5139/')">
                         <i class="uil uil-linkedin-alt"></i></div>
                     <div class="icon github" onclick="window.open('https://github.com/Shishirjaman')"><i class="uil uil-github-alt"></i></div>
-                    <div class="icon leetcode" onclick="window.open('https://leetcode.com/u/Shishir_Zaman/')"><i class="hgi-stroke hgi-leetcode"></i></div>
+                    <div class="icon leetcode" onclick="window.open('https://leetcode.com/u/Shishir_Zaman/')">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.851 3L4.63 12a2.06 2.06 0 0 0 0 2.965l5.555 5.421c.84.819 2.2.819 3.038 0L16 17.676"/><path d="m6.332 10.338l3.852-3.76a2.186 2.186 0 0 1 3.038 0l2.777 2.711M11 13h9"/></svg>
+                    </div>
                 </div>
             </div>
 
@@ -120,10 +133,10 @@
             </div>
             <div class="row">
                     <div class="about-info">
-                        <p>I am a Graduate Student at the Department of Computer Science in Bishops' University.</p>
+                        <p>I am a Graduate Student at the Department of Computer Science in Bishop's University.</p>
                         <p>
-                            Previously, I was a Software Engineer at BJIT Limited, Bangladesh. In that time I have worked as a offshore 
-                            engineer in OSHKOSH Corp. and Sony Digital Network Applications(SDNA). Before that, I Completed my BSc in Computer 
+                            Previously, I was a Software Engineer at BJIT Limited, Bangladesh. In that time I have worked as an offshore 
+                            engineer in OSHKOSH Corp. and Sony Digital Network Applications(SDNA). Before that, I completed my BSc in Computer 
                             Science and Engineering from East West University, Bangladesh. During my undergrad, I worked with Dr. Shamim H Ripon on Forecasting.
                         </p>
                     </div>
@@ -277,7 +290,7 @@
             </div>
             <div class="row">
                     <div class="education-info">
-                        <h3 class="BU">Bishops University</h3>
+                        <h3 class="BU">Bishop's University</h3>
                         <p>Pursuing MSc in Computer Science</p>
                         <p>January 2024 - Present</p>
                     </div>
@@ -289,6 +302,27 @@
                     <p>May 2017 - July 2021</p>
                 </div>
         </div>
+        </section>
+
+        <!--################ Award & Honors Box ##################-->
+        <section class="section" id="award">
+            <div class="top-header">
+                <h1>Award and Honors <i class="uil uil-award"></i></h1>
+            </div>
+            <div class="row">
+                    <div class="award-info">
+                        <h3>Graduate Research Scholarship</h3>
+                        <p>Bishop's University</p>
+                        <p>Year: 2024-Present</p>
+                    </div>
+            </div>
+            <div class="row">
+                    <div class="award-info">
+                        <h3>Scholarship Award (Medha Lalon Fund)</h3>
+                        <p>East West University</p>
+                        <p>Year: 2020-2021</p>
+                    </div>
+            </div>
         </section>
 
         <!--################ Project Box ##################-->
@@ -355,20 +389,6 @@
             </div>
         </section>
 
-        <!--################ Award & Honors Box ##################-->
-        <section class="section" id="award">
-            <div class="top-header">
-                <h1>Award and Honors <i class="uil uil-award"></i></h1>
-            </div>
-            <div class="row">
-                    <div class="award-info">
-                        <h3>Scholarship Award(Medha Lalon Fund)</h3>
-                        <p>East West University</p>
-                        <p>Year: 2020-2021</p>
-                    </div>
-            </div>
-        </section>
-
         <!--################ Contact Box ##################-->
         <section class="section" id="contact">
             <div class="top-header">
@@ -377,8 +397,12 @@
             <div class="row">
                     <div class="contact-info">
                         <h2>Find me <i class="uil uil-location-arrow"></i></h2>
-                        <p><i class="uil uil-envelope"></i> Email: shishirjaman.sj@gmail.com</p>
-                        <p><i class="uil uil-phone"></i> Mobile: (+1)819-570-5040</p>
+                        <p><i class="uil uil-envelope"></i> Email: 
+                            <a href="mailto:shishirjaman.sj@gmail.com"></a>
+                            shishirjaman.sj@gmail.com</p>
+                        <p><i class="uil uil-phone"></i> Mobile: 
+                            <a href="tel:+18195705040"></a>
+                            (+1)819-570-5040</p>
                     </div>
             </div>
         </section>
@@ -452,7 +476,9 @@
             <div class="icon linkedin" onclick="window.open('https://www.linkedin.com/in/shishir-zaman-4b09b5139/')">
                 <i class="uil uil-linkedin-alt"></i></div>
             <div class="icon github" onclick="window.open('https://github.com/Shishirjaman')"><i class="uil uil-github-alt"></i></div>
-            <div class="icon leetcode" onclick="window.open('https://leetcode.com/u/Shishir_Zaman/')"><i class="hgi-stroke hgi-leetcode"></i></div>
+            <div class="icon leetcode" onclick="window.open('https://leetcode.com/u/Shishir_Zaman/')">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.851 3L4.63 12a2.06 2.06 0 0 0 0 2.965l5.555 5.421c.84.819 2.2.819 3.038 0L16 17.676"/><path d="m6.332 10.338l3.852-3.76a2.186 2.186 0 0 1 3.038 0l2.777 2.711M11 13h9"/></svg>
+            </div>
         </div>
         <div class="bottom-footer">
             <p>Copyright &copy; <a href="#home" style="text-decoration: none;">Shishir Zaman</a> - All rights reserved</p>
